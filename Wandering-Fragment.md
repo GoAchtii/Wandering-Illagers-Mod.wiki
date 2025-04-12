@@ -1,4 +1,4 @@
-### The third of the Wandering Gem which contains the last bits of power of faded gems.
+### The third of the Wandering Gem that contains the last bits of power of faded gems.
 
 How to get:
 - Found in the Gem Factory
