@@ -3,3 +3,5 @@
 Found in Dark Forests
 
 ![](https://i.imgur.com/JfJBExA.jpg)
+
+(Go find the secret loot!)
